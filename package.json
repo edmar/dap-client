@@ -1,0 +1,20 @@
+{
+  "name": "dap-client",
+  "version": "1.0.0",
+  "description": "Minimal example of programmatic debugging with vscode-js-debug",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --reporter=verbose",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@vitest/ui": "^3.2.4",
+    "@vscode/debugadapter-testsupport": "^1.68.0",
+    "@vscode/debugprotocol": "^1.68.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.2.4"
+  }
+}
